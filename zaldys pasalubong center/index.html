@@ -1,0 +1,451 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Find thoughtful treats and gifts at Zaldy's Pasalubong.">
+  <meta name="theme-color" content="#faf7ef">
+  <title>Zaldy's Pasalubong</title>
+  <link rel="icon" type="image/jpeg" href="assets/zaldys.jpg">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="top-bar">A thoughtful treat for every trip home</div>
+
+  <header class="header">
+    <a class="brand" href="#home" aria-label="Zaldy's Pasalubong home">
+      <img class="brand-logo" src="assets/zaldys.jpg" alt="">
+      <span>Zaldy's <small>Pasalubong</small></span>
+    </a>
+
+    <details class="menu">
+      <summary aria-label="Toggle navigation menu">
+        <span aria-hidden="true">☰</span>
+      </summary>
+      <nav class="menu-links" aria-label="Mobile navigation">
+        <a href="#home">Home</a>
+        <a href="#shop">Shop</a>
+        <a href="#story">Our story</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </details>
+
+    <nav class="desktop-menu" aria-label="Main navigation">
+      <a href="#home">Home</a>
+      <a href="#shop">Shop</a>
+      <a href="#story">Our story</a>
+      <a href="#contact">Contact</a>
+    </nav>
+
+    <a class="header-cta" href="#contact">
+      Get in touch <span aria-hidden="true">↗</span>
+    </a>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-copy">
+        <p class="eyebrow">A little taste of home</p>
+        <h1>Good things are meant to be <em>shared.</em></h1>
+        <p class="intro">
+          Find a favorite treat, pick up a thoughtful gift, and bring a little
+          joy to the people waiting at home.
+        </p>
+        <a class="button" href="#shop">
+          Explore the shop <span aria-hidden="true">→</span>
+        </a>
+        <p class="small-note">Local favorites, ready for your next visit.</p>
+      </div>
+
+      <div class="hero-photo">
+        <img
+          src="assets/zaldys.jpg"
+          alt="A selection of treats ready to share"
+          fetchpriority="high"
+        >
+        <span class="photo-caption">Picked with care, shared with love</span>
+      </div>
+    </section>
+
+    <section class="shop section" id="shop">
+      <div class="section-title">
+        <div>
+          <p class="eyebrow">A few customer favorites</p>
+          <h2>Something for everyone</h2>
+        </div>
+        <p>Browse our products. Contact us to ask about availability and prices.</p>
+      </div>
+
+      <input class="filter-radio" type="radio" name="product-filter" id="filter-all" checked>
+      <input class="filter-radio" type="radio" name="product-filter" id="filter-tarts">
+      <input class="filter-radio" type="radio" name="product-filter" id="filter-seeds">
+      <input class="filter-radio" type="radio" name="product-filter" id="filter-11-15">
+      <input class="filter-radio" type="radio" name="product-filter" id="filter-16-24">
+      <input class="filter-radio" type="radio" name="product-filter" id="filter-25-30">
+
+      <div class="product-filters" role="group" aria-label="Filter products">
+        <label for="filter-all">All</label>
+        <label for="filter-tarts">TARTS</label>
+        <label for="filter-seeds">SEEDS</label>
+        <label for="filter-11-15">OATMEALS</label>
+        <label for="filter-16-24">DRIEDS</label>
+        <label for="filter-25-30">POWDERS</label>
+      </div>
+
+      <div class="products">
+        <article class="product tarts">
+          <img src="assets/IMG_1247.jpg" alt="Tarts">
+          <div class="product-info">
+            <h3>Tarts</h3>
+            <p>A classic tart to enjoy with a cup of tea or coffee.</p>
+            <a class="product-link" href="#contact">Ask about this item →</a>
+          </div>
+        </article>
+
+        <article class="product tarts">
+          <img src="assets/IMG_1248.jpg" alt="UBE tarts">
+          <div class="product-info">
+            <h3>UBE Tarts</h3>
+            <p>UBE flavor in a handy treat for sharing.</p>
+            <a class="product-link" href="#contact">Ask about this item →</a>
+          </div>
+        </article>
+
+        <article class="product tarts">
+          <img src="assets/IMG_1249.jpg" alt="Durian tarts">
+          <div class="product-info">
+            <h3>DURIAN Tarts</h3>
+            <p>A durian tart for anyone curious to try something different.</p>
+            <a class="product-link" href="#contact">Ask about this item →</a>
+          </div>
+        </article>
+
+        <article class="product tarts">
+          <img src="assets/IMG_1250.jpg" alt="Yema tarts">
+          <div class="product-info">
+            <h3>YEMA Tarts</h3>
+            <p>A yema-inspired tart for a sweet snack break.</p>
+            <a class="product-link" href="#contact">Ask about this item →</a>
+          </div>
+        </article>
+
+        <article class="product seeds">
+          <img src="assets/IMG_1281.jpg" alt="Seeds">
+          <div class="product-info">
+            <h3>SEEDS</h3>
+            <p>A seed selection for your pantry or snack rotation.</p>
+            <a class="product-link" href="#contact">Ask about this item →</a>
+          </div>
+        </article>
+
+        <article class="product seeds">
+          <img src="assets/IMG_1282.jpg" alt="Product 6">
+          <div class="product-info">
+            <h3>ALMONDS SEED</h3>
+            <p>Almond seeds, ready to add variety to your day.</p>
+            <a class="product-link" href="#contact">Ask about this item →</a>
+          </div>
+        </article>
+
+        <article class="product seeds">
+          <img src="assets/IMG_1283.jpg" alt="Product 7">
+          <div class="product-info">
+            <h3>SUNFLOWER SEED</h3>
+            <p>Sunflower seeds for a simple snack or recipe addition.</p>
+            <a class="product-link" href="#contact">Ask about this item →</a>
+          </div>
+        </article>
+
+        <article class="product seeds">
+          <img src="assets/IMG_1284.jpg" alt="Product 8">
+          <div class="product-info">
+            <h3>PUMPKIN SEED</h3>
+            <p>Pumpkin seeds to keep on hand for snacking or cooking.</p>
+            <a class="product-link" href="#contact">Ask about this item →</a>
+          </div>
+        </article>
+
+        <article class="product seeds">
+          <img src="assets/IMG_1285.jpg" alt="Product 9">
+          <div class="product-info">
+            <h3>FENUGREEK SEED</h3>
+            <p>Fenugreek seeds for your kitchen pantry.</p>
+            <a class="product-link" href="#contact">Ask about this item →</a>
+          </div>
+        </article>
+
+        <article class="product seeds">
+          <img src="assets/IMG_1286.jpg" alt="Product 10">
+          <div class="product-info">
+            <h3>CHIA SEED</h3>
+            <p>Chia seeds for adding to your favorite foods.</p>
+            <a class="product-link" href="#contact">Ask about this item →</a>
+          </div>
+        </article>
+
+        <article class="product group-11-15">
+          <img src="assets/IMG_1301.jpg" alt="Product 11">
+          <div class="product-info">
+            <h3>OATMEALS</h3>
+            <p>Oatmeal for a comforting start to the day.</p>
+            <a class="product-link" href="#contact">Ask about this item →</a>
+          </div>
+        </article>
+
+        <article class="product group-11-15">
+          <img src="assets/IMG_1302.jpg" alt="Product 12">
+          <div class="product-info">
+            <h3>MIXED FRUIT YOGURT</h3>
+            <p>A mixed-fruit yogurt option for a quick snack.</p>
+            <a class="product-link" href="#contact">Ask about this item →</a>
+          </div>
+        </article>
+
+        <article class="product group-11-15">
+          <img src="assets/IMG_1303.jpg" alt="Product 13">
+          <div class="product-info">
+            <h3>MIXED CHIA SEED YOGURT</h3>
+            <p>A chia seed yogurt mix with a little extra variety.</p>
+            <a class="product-link" href="#contact">Ask about this item →</a>
+          </div>
+        </article>
+
+        <article class="product group-11-15">
+          <img src="assets/IMG_1304.jpg" alt="Product 14">
+          <div class="product-info">
+            <h3>MIXED NUTS YOGURT</h3>
+            <p>A mixed-nut yogurt option for snack time.</p>
+            <a class="product-link" href="#contact">Ask about this item →</a>
+          </div>
+        </article>
+
+        <article class="product group-11-15">
+          <img src="assets/IMG_1306.jpg" alt="Product 15">
+          <div class="product-info">
+            <h3>BANANA APPLE OATMEAL CEREAL</h3>
+            <p>Banana and apple oatmeal cereal for breakfast or a snack.</p>
+            <a class="product-link" href="#contact">Ask about this item →</a>
+          </div>
+        </article>
+
+        <article class="product group-16-24">
+          <img src="assets/IMG_1310.jpg" alt="Product 16">
+          <div class="product-info">
+            <h3>DRIEDS</h3>
+            <p>A selection of dried treats to browse and enjoy.</p>
+            <a class="product-link" href="#contact">Ask about this item →</a>
+          </div>
+        </article>
+
+        <article class="product group-16-24">
+          <img src="assets/IMG_1311.jpg" alt="Product 17">
+          <div class="product-info">
+            <h3>DRIED CRANBERRIES</h3>
+            <p>Dried cranberries for snacking or adding to a recipe.</p>
+            <a class="product-link" href="#contact">Ask about this item →</a>
+          </div>
+        </article>
+
+        <article class="product group-16-24">
+          <img src="assets/IMG_1312.jpg" alt="Product 18">
+          <div class="product-info">
+            <h3>DRIED BLUEBERRIES</h3>
+            <p>Dried blueberries to enjoy by the handful or use in a dish.</p>
+            <a class="product-link" href="#contact">Ask about this item →</a>
+          </div>
+        </article>
+
+        <article class="product group-16-24">
+          <img src="assets/IMG_1313.jpg" alt="Product 19">
+          <div class="product-info">
+            <h3>DRIED DUBAI DATES</h3>
+            <p>Dried Dubai dates for a naturally sweet snack.</p>
+            <a class="product-link" href="#contact">Ask about this item →</a>
+          </div>
+        </article>
+
+        <article class="product group-16-24">
+          <img src="assets/IMG_1314.jpg" alt="Product 20">
+          <div class="product-info">
+            <h3>DRIED STRAWBERRIES</h3>
+            <p>Dried strawberries for a fruity bite between meals.</p>
+            <a class="product-link" href="#contact">Ask about this item →</a>
+          </div>
+        </article>
+
+        <article class="product group-16-24">
+          <img src="assets/IMG_1315.jpg" alt="Product 21">
+          <div class="product-info">
+            <h3>DRIED KIWI</h3>
+            <p>Dried kiwi for a different kind of fruity snack.</p>
+            <a class="product-link" href="#contact">Ask about this item →</a>
+          </div>
+        </article>
+
+        <article class="product group-16-24">
+          <img src="assets/IMG_1316.jpg" alt="Product 22">
+          <div class="product-info">
+            <h3>DRIED MANGO</h3>
+            <p>Dried mango for a familiar, fruity treat.</p>
+            <a class="product-link" href="#contact">Ask about this item →</a>
+          </div>
+        </article>
+
+        <article class="product group-16-24">
+          <img src="assets/IMG_1317.jpg" alt="Product 23">
+          <div class="product-info">
+            <h3>DRIED MANGO (CHILI)</h3>
+            <p>Dried mango with chili for a sweet-and-spicy option.</p>
+            <a class="product-link" href="#contact">Ask about this item →</a>
+          </div>
+        </article>
+
+        <article class="product group-16-24">
+          <img src="assets/IMG_1318.jpg" alt="Product 24">
+          <div class="product-info">
+            <h3>DRIED PINEAPPLE</h3>
+            <p>Dried pineapple for a bright, fruity snack.</p>
+            <a class="product-link" href="#contact">Ask about this item →</a>
+          </div>
+        </article>
+
+        <article class="product group-25-30">
+          <img src="assets/IMG_1344.jpg" alt="Product 25">
+          <div class="product-info">
+            <h3>POWDERS</h3>
+            <p>A range of powders to explore for your kitchen.</p>
+            <a class="product-link" href="#contact">Ask about this item →</a>
+          </div>
+        </article>
+
+        <article class="product group-25-30">
+          <img src="assets/IMG_1345.jpg" alt="Product 26">
+          <div class="product-info">
+            <h3>FENUGREEK</h3>
+            <p>Fenugreek powder for your pantry collection.</p>
+            <a class="product-link" href="#contact">Ask about this item →</a>
+          </div>
+        </article>
+
+        <article class="product group-25-30">
+          <img src="assets/IMG_1346.jpg" alt="Product 27">
+          <div class="product-info">
+            <h3>TURMERIC</h3>
+            <p>Turmeric powder, ready to use in your cooking.</p>
+            <a class="product-link" href="#contact">Ask about this item →</a>
+          </div>
+        </article>
+
+        <article class="product group-25-30">
+          <img src="assets/IMG_1347.jpg" alt="Product 28">
+          <div class="product-info">
+            <h3>SALABAT</h3>
+            <p>Salabat powder for a convenient ginger drink mix.</p>
+            <a class="product-link" href="#contact">Ask about this item →</a>
+          </div>
+        </article>
+
+        <article class="product group-25-30">
+          <img src="assets/IMG_1349.jpg" alt="Product 29">
+          <div class="product-info">
+            <h3>SWEET SALABAT</h3>
+            <p>Sweet salabat powder for a sweeter take on salabat.</p>
+            <a class="product-link" href="#contact">Ask about this item →</a>
+          </div>
+        </article>
+
+        <article class="product group-25-30">
+          <img src="assets/IMG_1350.jpg" alt="Product 30">
+          <div class="product-info">
+            <h3>CINNAMON</h3>
+            <p>Cinnamon powder for adding to drinks or recipes.</p>
+            <a class="product-link" href="#contact">Ask about this item →</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="story" id="story">
+      <div class="story-image">
+        <img
+          src="assets/IMG_(1).jpg"
+          alt="A display of treats at Zaldy's Pasalubong"
+          loading="lazy"
+        >
+      </div>
+
+      <details class="story-details">
+        <summary>
+          <p class="eyebrow">From our shop to your loved ones</p>
+          <h2>A small gift can make a big memory.</h2>
+          <span class="story-hint">
+            Tap to read our story <span aria-hidden="true">＋</span>
+          </span>
+        </summary>
+
+        <div class="story-copy">
+          <p>
+            Before starting his own business, my father bought chicharon from
+            other business owners. For several years, he traveled even to
+            Cagayan to pick up chicharon from his supplier.
+          </p>
+          <p>
+            As time went on, he became curious about how chicharon was made.
+            He observed the process and asked the staff about each step. We
+            later realized he was learning because he hoped to make his own
+            chicharon and grow the business.
+          </p>
+          <p>
+            One day, he shared his idea with us: “What if I build my own
+            chicharon factory?” We were surprised and could hardly believe he
+            was serious. Months later, he told us he was already looking for
+            land to build it. That was when we knew he meant it.
+          </p>
+          <p>
+            Zaldy's Pasalubong / Chicharon began in 2018. The business grew
+            quickly, and we are grateful for how far it has come. My father
+            would not have achieved all this without God.
+          </p>
+          <p><strong>All glory to God.</strong></p>
+          <a class="product-link" href="#contact">Visit or message us →</a>
+        </div>
+      </details>
+    </section>
+
+    <section class="contact section" id="contact">
+      <p class="eyebrow">We’re happy to help</p>
+      <h2>Looking for something special?</h2>
+      <a
+        class="button"
+        href="https://www.facebook.com/profile.php?id=100054392715541"
+        target="_blank"
+        rel="noopener noreferrer"
+      >
+        Contact the shop <span aria-hidden="true">↗</span>
+      </a>
+
+      <div class="shop-details">
+        <span>Shop address</span>
+        <p>
+          Sumpong Brgy 2, Malaybalay City, Bukidnon, across from Bukidnon
+          National High School, Malaybalay, Philippines, 8700
+        </p>
+
+        <span>Opening hours</span>
+        <p>Monday–Saturday: 8am–8pm</p>
+        <p>Sunday: Half day, 8am–12pm</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+<a class="brand footer-brand" href="#home">
+  <img class="brand-logo" src="assets/zaldys.jpg" alt="">
+  <span>Zaldy's <small>Pasalubong</small></span>
+</a>
+
+    <p>Good things are meant to be shared.</p>
+    <a href="#home">Back to top ↑</a>
+  </footer>
+</body>
+</html>
